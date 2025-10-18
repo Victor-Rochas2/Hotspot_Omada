@@ -1,0 +1,83 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<link rel="stylesheet" href="index.css" type="text/css" />
+<body>
+
+    <div class="container">
+        <div class="card">
+            <img src="logo.png" alt="Supermercado Somar" class="logo" />
+            <h1>Bem-vindo ao Wi-Fi do Supermercado Somar</h1>
+            <p class="subtitulo">Responda as perguntas abaixo para liberar o acesso gratuito à internet.</p>
+
+            <form id="form-perguntas">
+                <label>1️⃣ Com que frequência você faz compras no Somar?</label>
+                <select name="frequencia" required>
+                <option value="">Selecione</option>
+                <option value="Semanalmente">Semanalmente</option>
+                <option value="Quinzenalmente">Quinzenalmente</option>
+                <option value="Mensalmente">Mensalmente</option>
+                </select>
+
+                <label>2️⃣ Como você avalia o atendimento dos nossos colaboradores?</label>
+                <select name="avaliacao" required>
+                <option value="">Selecione</option>
+                <option value="Excelente">Excelente</option>
+                <option value="Bom">Bom</option>
+                <option value="Regular">Regular</option>
+                <option value="Ruim">Ruim</option>
+                </select>
+
+                <label>3️⃣ Qual setor você mais costuma visitar?</label>
+                <select name="setor" required>
+                <option value="">Selecione</option>
+                <option value="Hortifruti">Hortifruti</option>
+                <option value="Açougue">Açougue</option>
+                <option value="Padaria">Padaria</option>
+                <option value="Limpeza e Higiene">Limpeza e Higiene</option>
+                <option value="Mercearia">Mercearia</option>
+                </select>
+
+                <button id="enviar">Responder</button>
+            </form>
+
+            
+            <footer>© 2025 Supermercado Somar - Todos os direitos reservados</footer>
+            <!--campo obrigatorio para funcionar OMADA-->
+            <div class="oper-section-inner">
+                <span id="oper-hint" style="color: red"></span>
+                <div id="hotspot-section">
+                    <select id="hotspot-selector" class="oper-section-item"></select>
+                </div>
+                <form id="login-form">
+                    <div id="input-voucher">
+                        <input id="voucherCode" class="oper-section-item input" name="voucherCode" type="hidden" placeholder="Voucher Code"/>
+                    </div>
+                    <div id="input-user">
+                        <input id="username" class="oper-section-item input" name="username" type="hidden" placeholder="Username"/>
+                    </div>
+                    <div id="input-password" class="user-input">
+                        <input id="password" class="oper-section-item input" name="password" type="hidden"  placeholder="Password"/>
+                    </div>
+                    <div id="input-simple">
+                        <input id="simplePassword" class="password oper-section-item" name="simplePassword" type="hidden" placeholder="Password"/>
+                    </div>
+                    <div id="input-phone-num">
+                        <span class="add">+</span><input id="country-code" class="input"><input id="phone-number" class="input" name="phone-number" type="hidden" placeholder="Phone Number"/>
+                    </div>
+                    <div id="input-verify-code">
+                        <input id="verify-code" class="input" name="verify-code" type="hidden" placeholder="Verification Code"/><button id="get-code" class="button">Get Code</button>
+                    </div>
+                    <input name="clientMac" id="cMac" style="display:none"/>
+                    <input name="radiusSvrIp" id="radiusServerIp" style="display:none"/>
+                </form>
+                <div id="button-area">
+                    <button id="button-login" class="button oper-section-item">Log In</button>
+            </div>
+        </div>
+    
+    </div>
+    <script src="jquery.min.js"></script>
+</body>
+<script src="index.js"></script>
+
+
